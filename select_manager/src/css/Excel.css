@@ -1,0 +1,28 @@
+table {
+  border-collapse: collapse;
+  width: 100%; /* 100% 너비 */
+  margin-top: 16px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: center;
+}
+input[type="file"] {
+  margin-bottom: 8px;
+}
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+}
+input {
+  font-size: 14px;
+}
+span {
+  user-select: none;
+  cursor: pointer;
+}
+.search-container{margin: 16px 0; display: flex; gap: 8px; flex-wrap: wrap;align-items: center;justify-content: center;}
+.editable-ui{cursor: pointer; user-select: none; border: 1px solid #ccc;padding: 2px 10px;border-radius: 7px;transition: all 0.2s;}
+.editable-ui:hover{background-color: #f0f0f0;}
